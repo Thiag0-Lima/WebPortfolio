@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Thiago Lima - Desenvolvedor Front-End e Estudante de Engenharia de Software">
+    <title>Thiago Lima - Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header fixo que acompanha o scroll da página -->
+    <header>
+        <div class="header-container">
+            <nav>
+                <!-- Logo clicável que volta pro topo -->
+                <div class="logo">
+                    <a class="logo" href="#about-me">Thiago <span style="color: #f39c12;">Lima</span></a>
+                </div>
+                
+                <!-- Menu de navegação principal -->
+                <ul class="nav-links">
+                    <li><a href="#about-me">Sobre Mim</a></li>
+                    <li><a href="#education">Formação</a></li>
+                    <li><a href="#portfolio">Portfólio</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                    <li><button class="theme-toggle" aria-label="Alternar tema">🌙</button></li>
+                </ul>
+                
+                <!-- Botão toggle que aparece só no em telas menores -->
+                <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Primeira seção: apresentação pessoal -->
+    <section id="about-me" class="about-me">
+        <img class="main-pic" src="images/pic.png" alt="Foto de Thiago Lima">
+        <h1>Thiago <span">Lima</span></h1>
+        <p class="subtitle">Desenvolvedor Front-End | Estudante de Engenharia de Software</p>
+
+        <!-- Card com texto sobre mim e personalização inline -->
+        <div class="about-text">
+            <p>Olá! Sou Thiago Lima, tenho 25 anos, sou natural do Rio de Janeiro e atualmente residente em Santa Catarina. <br>Minha jornada profissional é focada em <span class="highlight">Desenvolvimento Front-End</span>, <span class="highlight">Análise de Dados</span> e <span class="highlight">Vendas</span> onde busco sempre transformar ideias complexas em soluções claras e eficazes. Além da tecnologia gosto de utilizar meu tempo livre com música, games, basquete, animes e principalmente com minha família.</p>
+        </div>
+
+        <!-- Links para redes sociais -->
+        <div class="about-buttons">
+            <a href="https://wa.me/qr/YV3WVRJ4OMGBD1" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <img class="img-button" src="images/logos-social/whatsapp.png" alt="WhatsApp">
+            </a>
+            <a href="https://www.linkedin.com/in/thiago-oliveira-de-lima-2432a622a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <img class="img-button" src="images/logos-social/linkedin.png" alt="LinkedIn">
+            </a>
+            <a href="https://github.com/Thiag0-Lima" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <img class="img-button" src="images/logos-social/github.png" alt="GitHub">
+            </a>
+            <a href="https://www.instagram.com/tholiveiraxx/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <img class="img-button" src="images/logos-social/instagram.png" alt="Instagram">
+            </a>
+        </div>
+    </section>
+
+    <!-- Seção de formação acadêmica e habilidades -->
+    <section id="education" class="education">
+        <h1>Formação</h1>
+        
+        <!-- Cards de idiomas e cursos lado a lado -->
+        <div class="education-grid">
+            <div class="education-card">
+                <h2>Idiomas</h2>
+                <ul>
+                    <li>Português Brasileiro - <span class="skill-level">Nativo</span></li>
+                    <li>Inglês - <span class="skill-level">Avançado</span></li>
+                </ul>
+            </div>
+
+            <div class="education-card">
+                <h2>Cursos</h2>
+                <ul>
+                    <li>Engenharia de Software - <span class="skill-level">UNINTER (Cursando)</span></li>
+                    <li>Técnico em Editoração Eletrônica - <span class="skill-level">FAETEC RJ</span></li>
+                    <li>Web Development - <span class="skill-level">Drª Angela Yu - UDEMY</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Grid responsivo em telas maiores e menores com hard e soft skills -->
+        <div class="skills-container">
+            <div class="skills">
+                <h2>Hard Skills</h2>
+                <ul>
+                    <!-- Criei um container generico para personalizar o nivel das minhas habilidades -->
+                    <li>HTML - <span class="skill-level">Avançado</span></li>
+                    <li>CSS - <span class="skill-level">Intermediário</span></li>
+                    <li>JavaScript - <span class="skill-level">Intermediário</span></li>
+                    <li>Python - <span class="skill-level">Básico</span></li>
+                    <li>SQL - <span class="skill-level">Básico</span></li>
+                    <li>Git - <span class="skill-level">Básico</span></li>
+                    <li>Excel - <span class="skill-level">Médio-Avançado</span></li>
+                    <li>Power BI - <span class="skill-level">Intermediário</span></li>
+                </ul>
+            </div>
+            <div class="skills">
+                <h2>Soft Skills</h2>
+                <ul>
+                    <li>Comunicação</li>
+                    <li>Trabalho em Equipe</li>
+                    <li>Resolução de Problemas</li>
+                    <li>Adaptabilidade</li>
+                    <li>Gestão do Tempo</li>
+                    <li>Pensamento Crítico</li>
+                    <li>Liderança</li>
+                    <li>Proatividade</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfólio com projetos desenvolvidos -->
+    <section id="portfolio" class="portfolio">
+        <h1>Portfólio</h1>
+        <div class="portfolio-container">
+            <!-- Cada projeto tem imagem, descrição e link -->
+            <div class="project">
+                <img src="images/project-1.png" alt="Screenshot do Web Portfolio">
+                <h3>Web Portfolio</h3>
+                <p>Primeiro portfólio utilizando HTML, CSS e JavaScript.</p>
+                <a href="https://thiag0-lima.github.io/Web-Portifolio-v2.0/" target="_blank" rel="noopener noreferrer">Ver Projeto</a>
+            </div>
+            
+            <div class="project">
+                <img src="images/project-2.png" alt="Screenshot do Website sobre Autismo">
+                <h3>Website - Autismo v.1</h3>
+                <p>Website desenvolvido para fase 1 da Atividade Extensionista - Uninter</p>
+                <a href="https://thiag0-lima.github.io/autism-website/" target="_blank" rel="noopener noreferrer">Ver Projeto</a>
+            </div>
+            
+            <!-- Div adicional genérica para poder adicionar projetos no futuro -->
+            <div class="project">
+                <img class="coming-soon-img" src="images/coming-soon.jpg" alt="Em breve">
+                <h3>Projeto 3</h3>
+                <p>Projeto em andamento!</p>
+                <a href="#portfolio" class="disabled-link">Botão Inativo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário de contato com validação -->
+    <section id="contact" class="contact">
+        <h1>Contate-me</h1>
+        <form id="contact-form">
+            <!-- Campo nome -->
+            <div class="form-group">
+                <label for="name">Nome:</label>
+                <input type="text" id="name" name="name" required>
+                <span class="error-message" id="name-error"></span>
+            </div>
+            
+            <!-- Campo email -->
+            <div class="form-group">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+                <span class="error-message" id="email-error"></span>
+            </div>
+            
+            <!-- Campo assunto -->
+            <div class="form-group">
+                <label for="subject">Assunto:</label>
+                <input type="text" id="subject" name="subject" required>
+                <span class="error-message" id="subject-error"></span>
+            </div>
+            
+            <!-- Campo mensagem -->
+            <div class="form-group">
+                <label for="message">Mensagem:</label>
+                <textarea name="message" id="message" required rows="5"></textarea>
+                <span class="error-message" id="message-error"></span>
+            </div>
+            
+            <!-- Botão de envio -->
+            <div class="submit">
+                <button type="submit">Enviar</button>
+            </div>
+        </form>
+        
+        <!-- Área para exibir mensagens de sucesso ou erro -->
+        <div id="message-status" class="message-status"></div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2025 Thiago Lima. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- JavaScript carrega por último para não travar o carregamento da página -->
+    <script src="script.js"></script>
+</body>
+</html>
